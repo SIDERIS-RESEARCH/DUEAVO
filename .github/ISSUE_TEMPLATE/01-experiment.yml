@@ -1,0 +1,31 @@
+name: Propose an experiment
+description: Describe one rendering idea and a test that could disprove it.
+title: "[Experiment] "
+body:
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: What do you expect to change?
+      description: Choose one effect and one proposed change.
+      placeholder: A rough panel could use fewer reflection samples while the camera is still.
+    validations:
+      required: true
+  - type: textarea
+    id: scene
+    attributes:
+      label: How can someone reproduce the scene?
+      description: Describe the geometry, material, camera path and any moving objects.
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: What would disprove the idea?
+      description: Specify the baseline, the timing metric and a visible failure to check for.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Relevant API, hardware or reference
+      description: Add a public link or a diagram if it helps.

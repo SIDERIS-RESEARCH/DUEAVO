@@ -1,0 +1,17 @@
+# Local builds and editor state
+/build/
+/out/
+.cache/
+.vs/
+.idea/
+*.user
+.DS_Store
+Thumbs.db
+
+# Keep raw captures and local measurements out of commits by default.
+/captures/
+/results/
+*.rdc
+*.wpix
+*.rgp
+*.log

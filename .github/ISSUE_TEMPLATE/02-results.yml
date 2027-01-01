@@ -1,0 +1,46 @@
+name: Report a benchmark
+description: Share a reproducible timing comparison or image quality regression.
+title: "[Benchmark] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        See the [benchmark protocol](https://github.com/SIDERIS-RESEARCH/DUEAVO/blob/main/docs/benchmarking.md).
+        Remove account details and private paths from any attachments.
+  - type: dropdown
+    id: source
+    attributes:
+      label: Source of the measurement
+      options:
+        - Controlled test scene
+        - Game build
+        - Independent reference implementation
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Project and exact build or commit
+    validations:
+      required: true
+  - type: textarea
+    id: platform
+    attributes:
+      label: Test system and graphics settings
+      description: Include GPU, CPU, OS, driver, API, input and output resolutions, denoiser, upscaler and frame generation state.
+    validations:
+      required: true
+  - type: textarea
+    id: procedure
+    attributes:
+      label: Replay instructions
+      description: Include scene, camera path, settings, warm-up, sample count and run order.
+    validations:
+      required: true
+  - type: textarea
+    id: findings
+    attributes:
+      label: Frame times and image quality
+      description: Give median and P99 in milliseconds for each run. Include any regressions, missing comparisons and links to publishable data.
+    validations:
+      required: true
